@@ -8,7 +8,7 @@ It generates a **personalized zodiac sign, compliment, emotional message, recomm
 ## 🔗 Live Preview
 
 <p align="center">
-  <a href="https://your-username.github.io/Zodiac-Message-Generator/" target="_blank">
+  <a href="https://ayush4828.github.io/Astrology-App/" target="_blank">
     <img src="https://img.shields.io/badge/🔮%20Live%20Preview-Click%20Here-brightgreen?style=for-the-badge">
   </a>
 </p>
